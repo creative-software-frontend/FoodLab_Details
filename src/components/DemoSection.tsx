@@ -17,6 +17,7 @@ const DemoSection = () => {
         { role: 'System Admin', email: 'admin@gmail.com', color: '#4f46e5' },
         { role: 'Restaurant', email: 'restaurant@gmail.com', color: '#0ea5e9' },
         { role: 'Delivery Rider', email: 'rider@gmail.com', color: '#10b981' },
+        { role: 'Customer', email: 'customer@gmail.com', color: '#10b981' },
     ];
 
     const handleCopy = (email: string) => {
